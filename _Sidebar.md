@@ -1,1 +1,1 @@
-[Home](https://github.com/longle97/GameDesign/wiki/Battle-Ships)
+[# Contents](https://github.com/longle97/GameDesign/wiki/Battle-Ships)
