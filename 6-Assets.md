@@ -5,6 +5,10 @@
 ### Sprites
 * Title
 * Menu background
+* Start button
+* Credits button
+* Exit game button
+
 ### Audio
 * Select
 * Revert selection
@@ -19,6 +23,9 @@
 * Cruiser
 * Submarine
 * Destroyer
+* Explosion
+* 'Miss' indicator (X)
+* Selection indicator
 
 ### Audio
 * Change selection
@@ -28,5 +35,6 @@
 * Miss
 * Pause
 * Exit game
-* End game music (loop)
-* Background music (loop)
+* Win music (loop)
+* Fail music (loop)
+* Gameplay background music (loop)
