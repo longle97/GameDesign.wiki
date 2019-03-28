@@ -1,4 +1,4 @@
-# [Contents](https://github.com/longle97/GameDesign/wiki/Battle-Ships)
+# [Game Overview]
 
 [1 Team and Title Details (Long)](https://github.com/longle97/GameDesign/wiki/1-Team-and-Title-Details)
 
@@ -11,3 +11,6 @@
 [5 Gameplay (Jacob)](https://github.com/longle97/GameDesign/wiki/5-Gameplay)
 
 [6 Assets (Jacob)](https://github.com/longle97/GameDesign/wiki/6-Assets)
+
+# [Project]
+[Project details]
