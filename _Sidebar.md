@@ -13,4 +13,6 @@
 [6 Assets (Jacob)](https://github.com/longle97/GameDesign/wiki/6-Assets)
 
 # Project
-[Project details]
+[Project details](https://github.com/longle97/GameDesign/wiki/Project-Details)
+
+[Issues]
