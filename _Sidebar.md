@@ -1,4 +1,4 @@
-# [Game Overview]
+# Game Overview
 
 [1 Team and Title Details (Long)](https://github.com/longle97/GameDesign/wiki/1-Team-and-Title-Details)
 
@@ -12,5 +12,5 @@
 
 [6 Assets (Jacob)](https://github.com/longle97/GameDesign/wiki/6-Assets)
 
-# [Project]
+# Project
 [Project details]
