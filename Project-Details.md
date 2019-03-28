@@ -1,1 +1,3 @@
-Details
+For this project, the team is given the base code for the BattleShips game which is written in VB code. Each team member has run the program and will be reviewing the code for any functional issues, bugs, and unneeded code. The VB code is then converted to C#, which will be worked on in the following weeks. The code will adhere to a set of coding standards. Once the issues have been resolved, the team will be thinking of new features and extensions which could be implemented to the project. 
+
+The team will be using Trello for task management, Toggl for time management, and Slack for communication.
