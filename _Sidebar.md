@@ -15,4 +15,4 @@
 # Project
 [Project details](https://github.com/longle97/GameDesign/wiki/Project-Details)
 
-[Issues]
+[Issues](https://github.com/longle97/GameDesign/wiki/Issues)
