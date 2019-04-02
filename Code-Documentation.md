@@ -1,4 +1,4 @@
-Code that is commented out is a TODO - must be uncommented!
+Code that is commented out is a TODO - must be uncommented! Once converted to cs, the below info details what additional comments/documentation should be made.
 
 
 UtilityFunctions - 
