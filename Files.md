@@ -298,3 +298,20 @@ sound played when a player misses
 
 ### winner.wav
 sound played when a player wins
+
+***
+***
+
+# Possible Files not in use
+* "deploy_dir_button_horiz.jpg" and "deploy_dir_button_vert.jpg" have the same image. Possible to remove one and split the other image into two
+* "Swinburne.jpg" not in use
+* "explosion.jpg" only uses one part of its image
+* "spash.jpg" only uses one part of its image
+* "SwinGameStart.wav" wav version of the .ogg file
+* "SwinGameAni.png" png file of a jpg file
+* "siren.wav" implemented but does not exist in the resources folder
+* "FileDialog.txt" buttons described not being used / have no images
+* "AIEasy.vb" used but non-existent. probably needs to be created
+* fdfile/fdfolder and associated images are not being used for anything
+* All FileDialogs files are not being used
+
