@@ -1,12 +1,15 @@
+Code that is commented out is a TODO - must be uncommented!
+
+
 UtilityFunctions - 
 * Draw background/Animations could use more detail
-* Some lines commented out
+* Some code commented out
 
 MenuController
-* Lots of lines commented out
+* Lots of code commented out
 
 HighScoreController
-* Some lines commented out
+* Some code commented out
 
 GameResources
 * Needs lots more commenting, particularly in the second half
