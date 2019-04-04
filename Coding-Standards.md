@@ -43,7 +43,7 @@ public class BattleLog
 ```
 
 # Things to do
-* Use PascalCasing when abbreviating 3 characters or more, we do not want to be using all caps for abbreviations
+* Use PascalCasing when abbreviating 3 characters or more (but avoid uncommon abbreviations)
 
 _Example:_
 ```C#
