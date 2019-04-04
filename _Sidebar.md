@@ -15,6 +15,8 @@
 # Project
 [Project details](https://github.com/longle97/GameDesign/wiki/Project-Details)
 
+[Team meetings](https://github.com/longle97/GameDesign/wiki/Team-meetings)
+
 [Files](https://github.com/longle97/GameDesign/wiki/Files)
 
 [Issues](https://github.com/longle97/GameDesign/wiki/Issues)
