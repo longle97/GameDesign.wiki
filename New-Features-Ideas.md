@@ -15,4 +15,8 @@
 * Redesigned main menu with easier to use interface.
 
 ## Long's Ideas
-
+* Resizable window/resolution
+* Marked coordinated on axis
+* Turn music and sound effects on/off individually
+* Player ships displayed instead of boxes
+* Turn number
