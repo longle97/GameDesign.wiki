@@ -20,4 +20,4 @@
 * Turn music and sound effects on/off individually
 * Player's ships displayed instead of boxes when playing
 * Turn number
-* Option for brief pause in between turns
+* Last move indicator by player/AI
