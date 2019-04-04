@@ -6,6 +6,7 @@
 * [ESTHER] error sound is played sometimes when resetting ship placement
 
 # Game
+* [LONG] Fps counter information is cut off
 * [ESTHER] When a player clicks on the square that was already hit, it registers the hit when it shouldn't.
 * [ESTHER] AI is always set on hard difficulty
 
