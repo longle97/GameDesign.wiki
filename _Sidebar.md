@@ -22,3 +22,5 @@
 [Ideas for New Features](https://github.com/longle97/GameDesign/wiki/New-Features-Ideas)
 
 [Code Documentation](https://github.com/longle97/GameDesign/wiki/Code-Documentation)
+
+[Coding Standards](https://github.com/longle97/GameDesign/wiki/Coding-Standards)
