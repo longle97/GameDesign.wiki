@@ -18,5 +18,6 @@
 * Resizable window/resolution
 * Marked coordinated on axis
 * Turn music and sound effects on/off individually
-* Player ships displayed instead of boxes
+* Player's ships displayed instead of boxes when playing
 * Turn number
+* Option for brief pause in between turns
