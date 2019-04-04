@@ -22,7 +22,7 @@ For this project, we will be using the Telerik Code Converter made by Progress S
 
 [http://converter.telerik.com/](http://converter.telerik.com/)
 
-The drawback of using this converter are that there are no import/export options, so all code must be copy-pasted to the webpage and saved manually.  
+The drawback of using this converter are that there are no import options, so all code must be copy-pasted to the webpage manually.  
  
 # Tools
 The team will be using Trello for task management, Toggl for time management, and Slack for communication.
