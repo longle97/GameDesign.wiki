@@ -16,3 +16,4 @@ DeploymentController
 AIHardPlayer.cs
 * public AIHardPlayer(BattleShipsGame game) : base(game)
 * case AIStates.TargetingShip:
+
