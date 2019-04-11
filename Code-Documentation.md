@@ -10,3 +10,9 @@ GameResources
 
 DeploymentController
 * Needs more in depth comments throughout
+
+--
+
+AIHardPlayer.cs
+* public AIHardPlayer(BattleShipsGame game) : base(game)
+* case AIStates.TargetingShip:
