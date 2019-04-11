@@ -17,3 +17,14 @@ AIHardPlayer.cs
 * public AIHardPlayer(BattleShipsGame game) : base(game)
 * case AIStates.TargetingShip:
 
+AIMediumPlayer.cs
+* public AIMediumPlayer(BattleShipsGame controller) : base(controller)
+
+AIPlayer.cs
+* public AIPlayer(BattleShipsGame game) : base(game)
+
+ISeaGrid.cs
+* (?)Are the get statements complete? 
+
+HighScoreController.cs
+* Missing saving highscore function
